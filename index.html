@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SafaShield — AI Scam Message Checker</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="logo">🛡️ SafaShield</div><span>ForgeHacks Dec 2026 · AI + Cybersecurity</span></header>
+<main><section class="hero"><h1>Is that message a scam?</h1><p>Paste a suspicious SMS, WhatsApp, email, or link. SafaShield checks it <b>on your device</b> with a small machine-learning model + security heuristics — in English and Arabic. Nothing you paste is uploaded.</p>
+<div class="samples"><button data-sample="scam">Try a scam example</button><button data-sample="arabic">جرّب مثال عربي</button><button data-sample="safe">Try a safe example</button></div></section>
+<section class="card"><label for="msg">Message to check</label><textarea id="msg" rows="6" placeholder="e.g. URGENT: Your bank account is locked. Verify now at http://bit.ly/..."></textarea>
+<button id="check" class="primary">Check message</button><p class="hint">Educational tool — not a guarantee. When in doubt, contact the company through its official app/number, never the link in the message.</p></section>
+<section id="result" class="card hidden" aria-live="polite"><div class="score"><div id="gauge"><span id="pct">0%</span></div><div><h2 id="verdict"></h2><p id="summary"></p></div></div>
+<h3>Why?</h3><ul id="reasons"></ul><h3>What to do</h3><ul id="actions"></ul></section>
+<section class="grid"><div class="card"><h3>How the AI works</h3><p>A Naive Bayes text classifier is trained in your browser on a small labelled dataset of scam vs. legitimate messages (English + Arabic). Its probability is combined with transparent heuristics: shortened/look-alike links, urgency, requests for codes/passwords/money, prize bait, and impersonation cues.</p></div>
+<div class="card"><h3>Privacy by design</h3><p>No server, no account, no tracking. The model and your text never leave this page — important when the message contains personal details.</p></div>
+<div class="card"><h3>Who it's for</h3><p>Students and families receiving bank, delivery, prize, and account-verification scams — especially Arabic speakers underserved by English-only filters.</p></div></section>
+</main><footer>Built during ForgeHacks December 2026 · AI coding assistance disclosed in README</footer>
+<script src="app.js"></script></body></html>
